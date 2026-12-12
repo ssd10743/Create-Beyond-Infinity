@@ -12,7 +12,7 @@
 -XX:+UseZGC -XX:+ZGenerational -XX:+PerfDisableSharedMem
 ```
 ## 已知問題
-1.AeroEngine 的大型發動機風扇無法正常渲染，目前確定是 IRIS 所導致(除非 IEIS 或該模組更新修復，不然應該永遠會有這個問題)
+1.AeroEngine 的大型發動機風扇無法正常渲染，目前確定是 IRIS 所導致(除非 IRIS 或該模組更新修復，不然應該永遠會有這個問題)
 
 2.在高頻率的創建世界時，會遇到 Voxy World Gen 與 C2ME 產生衝突而引發遊戲崩潰
 
