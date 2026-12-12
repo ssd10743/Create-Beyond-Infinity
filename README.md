@@ -16,5 +16,10 @@
 
 2.在高頻率的創建世界時，會遇到 Voxy World Gen 與 C2ME 產生衝突而引發遊戲崩潰
 
+3.安裝ScalableLux在遊玩伺服器時，使用Create的板手將"物理化"的方塊拆除會導致遊戲閃退
+
+## 預計支援
+1.Radiance光線追蹤模組(暫時擱置，太多衝突了。或許永遠無法適配)
+
 
 所有模組皆來自於Modrinth、CurseForge與Github
